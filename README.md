@@ -1,4 +1,7 @@
-# Cyber Security and Machine Learning
+
+
+# Data Protection and Cyber Security and Machine Learning 
+* Reference book for my Data Protection and Cyber Security and Machine Learning course 
 
 * Companion to my book of the same name
 * AGS
