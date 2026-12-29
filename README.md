@@ -4,6 +4,14 @@
 * Reference book for my Data Protection and Cyber Security and Machine Learning course
 
 * [Main Book Lectures](https://www.youtube.com/playlist?list=PLZRqvbo45KOw)
+- [Hands-On AI Security and Red Teaming](https://www.youtube.com/playlist?list=PLJkNSeYcYBlC88vkG58yx3fHSobmCmDw_)
+* [AI Agents for Pentesting ](https://www.youtube.com/playlist?list=PLHSZe6NjhTwUa2jVwQgDM2BTyWVvbmAls)
+* [ Prompt Injection & Jailbreaking](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW)
+- [AI Safety Course (Summer Semester 2026)](https://github.com/aisa-group/tue-ai-safety-course)
+- [11-768: AI Agents](https://www.cmu-agents.com/)
+- [CS 2881 AI Safety](https://boazbk.github.io/mltheoryseminar/)
+- [CS 329Z: Engineering AI Agents](https://cs329z.stanford.edu/)
+  
 * [PWN College](https://pwn.college/)
 
 * MIT 6.566: Computer Systems Security (Spring 2026)https://css.csail.mit.edu/6.566/2026/)
