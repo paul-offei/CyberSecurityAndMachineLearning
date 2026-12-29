@@ -1,7 +1,11 @@
 
 
 # Data Protection and Cyber Security and Machine Learning 
-* Reference book for my Data Protection and Cyber Security and Machine Learning course 
+* Reference book for my Data Protection and Cyber Security and Machine Learning course
+
+* [Main Book Lectures](https://www.youtube.com/playlist?list=PLZRqvbo45KOw)
+* [PWN College](https://pwn.college/)
+* [Ziming Zhao](https://zzm7000.github.io/) 
 
 * Companion to my book of the same name
 * AGS
