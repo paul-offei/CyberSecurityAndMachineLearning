@@ -3,6 +3,11 @@
 # Data Protection and Cyber Security and Machine Learning 
 * Reference book for my Data Protection and Cyber Security and Machine Learning course
 
+* [TPU Research Cloud](https://sites.research.google/trc/about/)
+* [Thinking Machines Lab](https://thinkingmachines.ai/)
+* [https://www.together.ai/](https://www.together.ai/)
+* [7 Best Platforms to Train an AI Model Easily (2026)](https://adaptionlabs.ai/blog/best-platforms-to-train-ai-model-easily)
+
 * [Main Book Lectures](https://www.youtube.com/playlist?list=PLZRqvbo45KOw)
 - [Hands-On AI Security and Red Teaming](https://www.youtube.com/playlist?list=PLJkNSeYcYBlC88vkG58yx3fHSobmCmDw_)
 * [AI Agents for Pentesting ](https://www.youtube.com/playlist?list=PLHSZe6NjhTwUa2jVwQgDM2BTyWVvbmAls)
