@@ -9,6 +9,7 @@
 * [ Prompt Injection & Jailbreaking](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW)
 - [AI Safety Course (Summer Semester 2026)](https://github.com/aisa-group/tue-ai-safety-course)
 - [11-768: AI Agents](https://www.cmu-agents.com/)
+- [ COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/)
 - [CS 2881 AI Safety](https://boazbk.github.io/mltheoryseminar/)
 - [CS 329Z: Engineering AI Agents](https://cs329z.stanford.edu/)
   
