@@ -11,7 +11,7 @@
 * [Main Book Lectures](https://www.youtube.com/playlist?list=PLZRqvbo45KOw)
 - [Hands-On AI Security and Red Teaming](https://www.youtube.com/playlist?list=PLJkNSeYcYBlC88vkG58yx3fHSobmCmDw_)
 * [AI Agents for Pentesting ](https://www.youtube.com/playlist?list=PLHSZe6NjhTwUa2jVwQgDM2BTyWVvbmAls)
-* [ Prompt Injection & Jailbreaking](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW)
+* [ Prompt Injection & Jailbreaking](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW) || [prompt-injection-playground](https://github.com/beyefendi/prompt-injection-playground) || [Thesis Topics](https://lab.cybercampus.se/docs/thesis/?site)
 - [AI Safety Course (Summer Semester 2026)](https://github.com/aisa-group/tue-ai-safety-course)
 - [11-768: AI Agents](https://www.cmu-agents.com/)
 - [ COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/)
