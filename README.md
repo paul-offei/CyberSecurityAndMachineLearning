@@ -2,31 +2,50 @@
 
 # Data Protection and Cyber Security and Machine Learning 
 * Reference book for my Data Protection and Cyber Security and Machine Learning course
-
+* [Main Book Lectures](https://www.youtube.com/playlist?list=PLZRqvbo45KOw)
+#  [7 Best Platforms to Train an AI Model Easily (2026)](https://adaptionlabs.ai/blog/best-platforms-to-train-ai-model-easily)
 * [TPU Research Cloud](https://sites.research.google/trc/about/)
 * [Thinking Machines Lab](https://thinkingmachines.ai/)
 * [https://www.together.ai/](https://www.together.ai/)
-* [7 Best Platforms to Train an AI Model Easily (2026)](https://adaptionlabs.ai/blog/best-platforms-to-train-ai-model-easily)
 
-* [Main Book Lectures](https://www.youtube.com/playlist?list=PLZRqvbo45KOw)
+# LLMs
+- [CME 295 - Transformers & Large Language Models](https://cme295.stanford.edu/) || [Videos](https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy)
+- [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)
+
+#  AI Security
 - [Hands-On AI Security and Red Teaming](https://www.youtube.com/playlist?list=PLJkNSeYcYBlC88vkG58yx3fHSobmCmDw_)
 * [AI Agents for Pentesting ](https://www.youtube.com/playlist?list=PLHSZe6NjhTwUa2jVwQgDM2BTyWVvbmAls)
 * [ Prompt Injection & Jailbreaking](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW) || [prompt-injection-playground](https://github.com/beyefendi/prompt-injection-playground) || [Thesis Topics](https://lab.cybercampus.se/docs/thesis/?site)
+
+# AI Safety
 - [AI Safety Course (Summer Semester 2026)](https://github.com/aisa-group/tue-ai-safety-course)
-- [11-768: AI Agents](https://www.cmu-agents.com/)
-- [ COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/)
+- [COS 460: AI Safety and Alignment](https://www.ehazan.com/cos460/spring2027/)
 - [CS 2881 AI Safety](https://boazbk.github.io/mltheoryseminar/)
+- [Mathematical Foundations of AI Alignment](https://aaroth.github.io/cis-7000-ai-alignment/) || [Videos](https://www.youtube.com/playlist?list=PLV-9rXlIamSY)
+
+# AI Agent
+- [11-768: AI Agents](https://www.cmu-agents.com/)
 - [CS 329Z: Engineering AI Agents](https://cs329z.stanford.edu/)
   
-* [PWN College](https://pwn.college/)
 
-* MIT 6.566: Computer Systems Security (Spring 2026)https://css.csail.mit.edu/6.566/2026/)
+
+# Systems and Web Security
 * [Ziming Zhao](https://zzm7000.github.io/)
+* [NEU CY 5770 Software Vulnerabilities and Security](https://zzm7000.github.io/teaching/2027springcy5770/index.html)
+* [MIT 6.566: Computer Systems Security (Spring 2026)](https://css.csail.mit.edu/6.566/2026/)
+* [CS 253 Web Security](https://www.youtube.com/playlist?list=PL1y1iaEtjSYiiSGVlL1cHsXN_kvJOOhu-)
+* [PWN College](https://pwn.college/)
 
 # Cryptography
 - [Foundations of Cryptography (Lecture)](https://www.youtube.com/playlist?list=PLvWjdIPkm5YjIOKn--sRSojeslRMSkjQn)
 - [Proofs in Cryptography](https://www.youtube.com/playlist?list=PL9mNSKC0i-d8VKahrLPoEbUJgo9BwfMQ5)
 - [Math 417 - Cryptography - Summer, 2026](https://www.youtube.com/playlist?list=PLsw4Hnb_quRpAn7ZECz47Hjg0JUCVK2BP)
+- [NCSSM's Cryptography](https://www.youtube.com/playlist?list=PLE6ty64ouo1MYLUgQxDJ6Ruic_ghtUsro)
+- [MACS4200: Cryptography](https://www.youtube.com/playlist?list=PLE6ty64ouo1M7Xz6Qj5bgXZOoEE0qilX6)
+- [Fundamental Cryptography in Theory and Python](https://www.youtube.com/playlist?list=PLWjMI9CAmVU4--SmpzgswTvxLkZqC9QWn)
+- [SC 402 Elements of Cryptography Spring 2023](https://www.youtube.com/playlist?list=PLZ3QKRH1yB578X0V4JuJd4sbNZGMRu7Ig)
+- [Cryptography WS 2020/21](https://www.youtube.com/playlist?list=PLfX_2xRB__0NMha7KevY04wv4j77gf7yM)
+- [Cryptanalysis SS 2021](https://www.youtube.com/playlist?list=PLfX_2xRB__0OhOzA-rl6kvnLCCtrRoS7x)
 
  # Information Security
 - [ASU CSE 365: Information Assurance S21 from Tiffany Bao](https://www.youtube.com/playlist?list=PLV4Dfls5jUgwkc4-TgW0xO1bKIOItsUNU)
@@ -35,12 +54,7 @@
 - [CSE 365 S22 Introduction to Information Assurance from Adam Doupé](https://www.youtube.com/playlist?list=PLK06XT3hFPzj4KTlTzFNqSofj7_wgtu5N)
 - [Information Security WS 2021/22](https://www.youtube.com/playlist?list=PLfX_2xRB__0MMhdGA0SQlaMNeagRFmn9S)
 - [Information Security WS 2020/21](https://www.youtube.com/playlist?list=PLfX_2xRB__0PkZWCoekNXKCfadl7RbYSt)
-- [NCSSM's Cryptography](https://www.youtube.com/playlist?list=PLE6ty64ouo1MYLUgQxDJ6Ruic_ghtUsro)
-- [MACS4200: Cryptography](https://www.youtube.com/playlist?list=PLE6ty64ouo1M7Xz6Qj5bgXZOoEE0qilX6)
-- [Fundamental Cryptography in Theory and Python](https://www.youtube.com/playlist?list=PLWjMI9CAmVU4--SmpzgswTvxLkZqC9QWn)
-- [SC 402 Elements of Cryptography Spring 2023](https://www.youtube.com/playlist?list=PLZ3QKRH1yB578X0V4JuJd4sbNZGMRu7Ig)
-- [Cryptography WS 2020/21](https://www.youtube.com/playlist?list=PLfX_2xRB__0NMha7KevY04wv4j77gf7yM)
-- [Cryptanalysis SS 2021](https://www.youtube.com/playlist?list=PLfX_2xRB__0OhOzA-rl6kvnLCCtrRoS7x)
+
 
 * Companion to my book of the same name
 * AGS
